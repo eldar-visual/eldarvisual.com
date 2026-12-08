@@ -125,6 +125,16 @@
         ]
       },
       {
+        "title": "Miflas",
+        "category": "Architecture Studio Portfolio",
+        "desc": "A demo for an imagined architecture studio, presenting projects, architectural renderings, and design decisions through a clean, image-led layout.",
+        "tech": [
+          "Next.js",
+          "React",
+          "Netlify"
+        ]
+      },
+      {
         "title": "Are You In?",
         "category": "Youth Christian Community Website",
         "desc": "A demo bringing together teaching and worship videos, articles, faith stories, and an interactive journey through the Gospel.",
