@@ -100,15 +100,15 @@
   "ministries": {
     "metadata": {
       "title": "EldarVisual | Websites for Ministries",
-      "description": "Design and development of fast ministry websites that build supporter trust and make giving easier on any device."
+      "description": "Website planning, design and development for Christian ministries and nonprofits. View selected work and request a free initial website review."
     },
     "hero": {
       "imageAlt": "A crowd praising God",
-      "tag": "High-Performance Websites for Ministries",
-      "title": "Help More People",
-      "gradient": "Connect with Your Mission",
-      "subtitle": "We design and build modern, fast ministry websites that help supporters understand your work, trust your organization, and contribute easily from any device.",
-      "cta": "Request Your Website Audit"
+      "tag": "Website Planning · Design · Development",
+      "title": "Websites for Christian",
+      "gradient": "Ministries & Nonprofits",
+      "subtitle": "Help people understand your mission, find what they need and take the next step. I plan, design and build websites that connect your ministry with the people you serve and those who support your work.",
+      "cta": "Request a Free Website Review"
     },
     "problem": {
       "title": "Where Ministry Websites Create Donor Friction",
@@ -145,12 +145,12 @@
       ]
     },
     "audit": {
-      "title": "A Website Should Support Your Ministry, Not Hold It Back",
-      "description": "Share your website, and we’ll send you a personalized audit report by email highlighting opportunities to improve clarity, trust, performance, accessibility, and the overall supporter experience.",
+      "title": "Let’s take a look at your website.",
+      "description": "Share your website and I’ll review how clearly it communicates your mission and how easily visitors can find their way and take action.",
       "namePlaceholder": "Your Name",
       "emailPlaceholder": "Ministry Email",
       "websitePlaceholder": "Website URL (e.g., https://ministry.org)",
-      "submit": "Request Your Website Audit",
+      "submit": "Request My Free Website Review",
       "form": {
         "nameLabel": "Your Name",
         "emailLabel": "Ministry Email",
@@ -163,7 +163,7 @@
         "validationSummary": "Please check the highlighted fields.",
         "submitting": "Sending your request…",
         "successTitle": "Your Request Was Received",
-        "successDescription": "Thank you. We will review your website and contact you at the email address you provided to confirm the next steps.",
+        "successDescription": "Thank you. I’ll reply to the email address you provided to confirm the review scope and next steps.",
         "submitError": "Your request could not be sent. Your details are still in the form. Please try again or contact us by email.",
         "emailAlternative": "Contact Us by Email"
       }

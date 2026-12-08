@@ -243,3 +243,64 @@
     padding: 2rem 1rem;
   }
 }
+
+/* English landing page additions. Existing Hebrew layout and form styles remain scoped above. */
+.englishPage .heroViewport { width: 100%; left: auto; right: auto; margin-left: 0; margin-right: 0; min-height: 72vh; }
+.englishPage .heroContent { padding-bottom: 3rem; }
+.englishPage .title { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.1; }
+.englishPage .ctaGroup { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.75rem; }
+.secondaryCta, .proofLink { color: #bfdbfe; text-decoration: none; font-weight: 600; display: inline-block; padding: .65rem 0; text-underline-offset: .25em; }
+.secondaryCta:hover, .proofLink:hover { color: white; text-decoration: underline; }
+.englishPage a:focus-visible, .englishPage button:focus-visible, .englishPage input:focus-visible, .englishPage summary:focus-visible { outline: 3px solid #93c5fd; outline-offset: 5px; }
+.englishPage :is(#selected-work, #about, #audit-form) { scroll-margin-top: 2rem; }
+.workSection, .demoSection, .aboutSection, .approachSection { padding: 3.5rem 0; }
+.eyebrow { color: #93c5fd; font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; margin: 0 0 1rem; }
+.proofTitle { color: white; font-size: clamp(1.8rem, 3.4vw, 2.7rem); line-height: 1.2; letter-spacing: -.02em; margin: 0 0 1.75rem; }
+.projectRow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; }
+.previewLink { display: block; border-radius: 12px; overflow: hidden; border: 1px solid #334155; background: #111827; }
+.previewImage { display: block; width: 100%; height: auto; }
+.projectText h3 { color: white; font-size: 2rem; margin: 1rem 0; line-height: 1.2; }
+.projectText p, .aboutCopy p, .approachGrid p { color: #cbd5e1; font-size: 1.05rem; line-height: 1.7; margin: 0 0 1rem; }
+.projectBadge { display: inline-block; color: #bfdbfe; font-size: .8rem; border: 1px solid #334155; padding: .4rem .7rem; border-radius: 30px; }
+.demoSection, .aboutSection, .approachSection { border-top: 1px solid #243249; }
+.aboutSection { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 3rem; }
+.approachGrid { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+.approachGrid h3 { font-size: 1.1rem; color: #bfdbfe; margin: 0 0 .75rem; }
+.approachGrid p { font-size: .95rem; }
+.englishPage .auditSection > p { color: #cbd5e1; }
+.reviewScope { max-width: 620px; margin: 0 auto 2rem; }
+.auditSection .reviewScope p { color: #cbd5e1; font-size: .95rem; margin: 0 0 1rem; }
+.auditSection .reviewScope p:last-child { color: #aab9ce; font-size: .85rem; }
+.landingFooter { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #243249; color: #aab9ce; font-size: .9rem; }
+.landingFooter a { color: #bfdbfe; overflow-wrap: anywhere; }
+.screenReaderOnly { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+@media (max-width: 760px) {
+  .englishPage .heroViewport { min-height: 65vh; }
+  .englishPage .heroContent { padding: 3rem 1.25rem 2rem; }
+  .englishPage .container { padding: 0 1.25rem 3rem; }
+  .projectRow, .aboutSection, .approachGrid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .workSection, .demoSection, .aboutSection, .approachSection { padding: 2.5rem 0; }
+  .englishPage .auditSection { padding: 2rem 1.25rem; margin-top: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .englishPage *, .englishPage *::before, .englishPage *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.englishPage .workSection :global(.testimonial-section) { padding: 3rem 0 0; background: transparent; }
+.englishPage .workSection :global(.testimonial-container) { padding: 0; }
+
+.englishPage .heroContent {
+  transform: translateY(3.5rem);
+}
+
+.englishPage .heroContent {
+  transform: translateY(4.5rem);
+}
+
+.englishPage .heroViewport {
+  overflow: visible;
+  margin-bottom: 6.5rem;
+}
+
+.englishPage .imageWrapper {
+  overflow: hidden;
+}
