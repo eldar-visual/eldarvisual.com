@@ -125,6 +125,17 @@
         ]
       },
       {
+        "title": "Sphera",
+        "category": "Law & Technology Website",
+        "desc": "A concept website for a fictional lawyer advising technology companies and startups, combining an introduction to her approach, practice areas, and interactive content.",
+        "tech": [
+          "Next.js",
+          "React",
+          "CSS Modules",
+          "Netlify"
+        ]
+      },
+      {
         "title": "Miflas",
         "category": "Architecture Studio Portfolio",
         "desc": "A demo for an imagined architecture studio, presenting projects, architectural renderings, and design decisions through a clean, image-led layout.",

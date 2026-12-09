@@ -7,6 +7,7 @@ import './Portfolio.css';
 type PortfolioDictionary = typeof enDict.portfolio;
 const baseProjects = [
   { image: '/jts-hero.webp', link: 'https://johnnythescroll.com/', isDemo: false },
+  { image: '/sphera-preview.jpg', link: 'https://sphera-lawyer-concept.netlify.app/', isDemo: true },
   { image: '/miflas-preview.jpg', link: 'https://miflas-architecture-portfolio.netlify.app/', isDemo: true },
   { image: '/are-you-in-preview.png?v=62b75d43af16', link: 'https://areyouin.netlify.app/', isDemo: true },
   { image: '/adama-ptucha-preview.jpg', link: 'https://adama-ptucha.netlify.app/', isDemo: true },
